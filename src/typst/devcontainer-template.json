@@ -1,6 +1,6 @@
 {
     "id": "typst",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "name": "Typst Dev Container",
     "description": "Typst and Pandoc on Debian slim (with an optional :rust variant), plus the Tinymist extension for VS Code",
     "documentationURL": "https://github.com/1solomonwakhungu/typst-dev-container/tree/main/src/typst",
