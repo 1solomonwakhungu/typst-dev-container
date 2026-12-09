@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@primer/octicons-react": "^19.42.0",
+    "@primer/octicons-react": "^19.43.0",
     "@primer/react-brand": "^0.82.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
