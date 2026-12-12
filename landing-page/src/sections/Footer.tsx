@@ -1,5 +1,5 @@
 import { LogoMark } from '../components/LogoMark'
-import { AUTHOR_URL, REPO_URL } from '../lib/site'
+import { AUTHOR_URL, GHCR_PACKAGE_URL, HARLO_URL, REPO_URL } from '../lib/site'
 import styles from '../page.module.css'
 
 const groups = [
@@ -7,6 +7,7 @@ const groups = [
     title: 'Project',
     links: [
       { label: 'Repository', href: REPO_URL },
+      { label: 'GHCR Package', href: GHCR_PACKAGE_URL },
       { label: 'Issues', href: `${REPO_URL}/issues` },
       { label: 'Contributing', href: `${REPO_URL}/blob/main/CONTRIBUTING.md` },
       { label: 'License (MIT)', href: `${REPO_URL}/blob/main/LICENSE` },
@@ -15,6 +16,7 @@ const groups = [
   {
     title: 'Reference',
     links: [
+      { label: 'harlo.dev', href: HARLO_URL },
       { label: 'Typst documentation', href: 'https://typst.app/docs/' },
       { label: 'Pandoc user guide', href: 'https://pandoc.org/MANUAL.html' },
       { label: 'Dev Containers specification', href: 'https://containers.dev/' },
