@@ -7,10 +7,11 @@ import styles from '../page.module.css'
 
 const links = [
   { href: '#quick-start', label: 'Quick start' },
+  { href: '#specs', label: 'Specs' },
+  { href: '#compare', label: 'Compare' },
   { href: '#image', label: 'Image' },
   { href: '#usage', label: 'Usage' },
-  { href: '#upkeep', label: 'Upkeep' },
-  { href: '#notes', label: 'Notes' },
+  { href: '#faq', label: 'FAQ' },
 ]
 
 export function Nav() {

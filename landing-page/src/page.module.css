@@ -530,6 +530,61 @@
   text-align: right;
 }
 
+.tableWrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.proseTable th,
+.proseTable td {
+  height: auto;
+  padding: var(--base-size-12) var(--base-size-16) var(--base-size-12) 0;
+  vertical-align: top;
+  white-space: normal;
+  line-height: 1.5;
+}
+
+.proseTable thead th {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.proseTable tbody th {
+  min-width: 11rem;
+  font-family: var(--brand-body-fontFamily);
+  font-size: var(--brand-text-size-100);
+  font-weight: 600;
+  color: var(--brand-color-text-default);
+}
+
+.proseTable tbody td {
+  font-family: var(--brand-body-fontFamily);
+  font-size: var(--brand-text-size-100);
+  color: var(--brand-color-text-muted);
+}
+
+.proseTable tbody td.specValue {
+  min-width: 16rem;
+  font-family: var(--brand-fontStack-monospace);
+  font-size: 0.8125rem;
+  color: var(--brand-color-text-default);
+  overflow-wrap: anywhere;
+}
+
+.compareTable {
+  min-width: 58rem;
+}
+
+.compareTable tbody td.compareHighlight {
+  color: var(--brand-color-text-default);
+  font-weight: 500;
+}
+
+.snippetSplit {
+  margin-top: var(--base-size-20);
+}
+
 .rows {
   margin: 0;
 }

@@ -4,7 +4,7 @@ import { Fragment } from 'react'
 import { CodeBlock } from '../components/CodeBlock'
 import { CopyButton } from '../components/CopyButton'
 import { Split } from '../components/Layout'
-import { CODESPACES_URL, IMAGE, latestRow } from '../lib/site'
+import { CODESPACES_URL, IMAGE, UPDATED_YEAR, latestRow } from '../lib/site'
 import styles from '../page.module.css'
 
 const imageRef = `${IMAGE}:latest`
@@ -24,9 +24,9 @@ export function HeroSection() {
             Typst and Pandoc in one container
           </Heading>
           <Text as="p" size="400" variant="muted" className={styles.heroLede}>
-            A prebuilt Debian slim image with pinned versions of Typst and Pandoc, plus an optional :rust variant.
-            Open it in VS Code Dev Containers, GitHub Codespaces or plain Docker and get the same PDF build on every
-            machine.
+            A prebuilt, MIT-licensed multi-arch Debian slim container bundling pinned Typst, Pandoc, and Tinymist, with
+            an optional :rust variant. Open it in VS Code Dev Containers, GitHub Codespaces, or plain Docker for
+            identical PDF builds across macOS, Linux, Windows, and CI.
           </Text>
           <div className={styles.heroActions}>
             <Button as="a" href="#quick-start" variant="primary" hasArrow={false}>
@@ -52,8 +52,9 @@ export function HeroSection() {
               <CopyButton text={imageRef} label="Copy image reference" />
             </div>
             <span className={styles.fieldHint}>
-              Typst {latestRow.typst} and Pandoc {latestRow.pandoc} on Debian slim (~132 MB compressed). Optional
-              :rust variant with Rust {latestRow.rust}. linux/amd64 and linux/arm64. MIT licensed.
+              $0 / MIT open source · Updated {UPDATED_YEAR}. Typst {latestRow.typst} and Pandoc {latestRow.pandoc} on
+              debian:trixie-slim (~132 MB compressed). Optional :rust variant with Rust {latestRow.rust}. Multi-arch
+              linux/amd64 and linux/arm64 (Apple Silicon).
             </span>
           </div>
         </div>

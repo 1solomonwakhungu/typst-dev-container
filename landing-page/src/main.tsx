@@ -4,14 +4,21 @@ import './global.css'
 
 import { ThemeProvider } from '@primer/react-brand'
 import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 
 import App from './App.tsx'
 
-createRoot(document.getElementById('root')!).render(
+const container = document.getElementById('root')!
+const app = (
   <StrictMode>
     <ThemeProvider colorMode="dark">
       <App />
     </ThemeProvider>
-  </StrictMode>,
+  </StrictMode>
 )
+
+if (container.hasChildNodes() && container.firstChild?.nodeType !== Node.COMMENT_NODE) {
+  hydrateRoot(container, app)
+} else {
+  createRoot(container).render(app)
+}
