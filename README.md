@@ -33,7 +33,7 @@ Use it as a fast, reproducible Typst and Pandoc toolchain in VS Code Dev Contain
 <!-- toolchain-versions:start -->
 - **Typst**: 0.15.1 (`latest`, `slim`), 0.15.0, 0.14.2
 - **Pandoc**: 3.14
-- **Base images**: `debian:trixie-slim` (default / `:slim`) and `rust:1.100.0` (`:rust` variant, Debian 13 trixie)
+- **Base images**: `debian:trixie-slim` (default / `:slim`) and `rust:1.100.1` (`:rust` variant, Debian 13 trixie)
 <!-- toolchain-versions:end -->
 
 Each Typst release is published as its own multi-arch (`linux/amd64`, `linux/arm64`) tag on GHCR in both slim Debian (default) and Rust variants:
