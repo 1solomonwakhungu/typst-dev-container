@@ -10,8 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@primer/octicons-react": "^19.43.0",
-    "@primer/react-brand": "^0.82.0",
+    "@primer/octicons-react": "^19.43.1",
+    "@primer/react-brand": "^0.83.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -19,9 +19,9 @@
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "oxlint": "^1.95.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.97.0",
     "typescript": "~7.0.2",
-    "vite": "^8.3.6"
+    "vite": "^8.4.2"
   }
 }
